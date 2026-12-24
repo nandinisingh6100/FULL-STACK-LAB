@@ -1,0 +1,187 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f2fc;
+    color: #302650;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #30245e, #694bb0);
+    color: white;
+    padding: 25px 8% 65px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.status {
+    background: #245f49;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.hero {
+    margin-top: 65px;
+}
+
+.tag {
+    color: #d7c8ff;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.subtitle {
+    color: #ded4f7;
+}
+
+main {
+    max-width: 950px;
+    margin: -25px auto 50px;
+    padding: 0 20px;
+}
+
+.profile {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 5px 20px #30245e12;
+}
+
+.label {
+    color: #7959b5;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.profile h2 {
+    margin: 8px 0;
+}
+
+.profile p:last-child {
+    color: #777;
+    font-size: 14px;
+}
+
+.profile-icon {
+    background: #e9e0fc;
+    color: #6345a1;
+    padding: 17px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.overview, .work, .activity {
+    margin-top: 35px;
+}
+
+section h2 {
+    margin-bottom: 17px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.stat-card, .work-card, .activity {
+    background: white;
+    padding: 23px;
+    border-radius: 12px;
+}
+
+.stat-card span {
+    color: #886bbd;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.stat-card h3 {
+    margin: 10px 0 5px;
+}
+
+.stat-card p, .work-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+.work-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.tag-badge {
+    background: #eee8fc;
+    color: #6547a4;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.activity p {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.github-button {
+    display: inline-block;
+    background: #5940a0;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.github-button:hover {
+    background: #38266f;
+}
+
+footer {
+    background: #30245e;
+    color: #ded4f7;
+    text-align: center;
+    padding: 25px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        padding: 18px;
+    }
+}
